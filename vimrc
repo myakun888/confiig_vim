@@ -3,8 +3,9 @@ set mouse=a    "ini untuk agar layar dapat di secrol kebawah meski teks tidak ad
 
 set hlsearch "ini agar pencarian menjadi berwarna , bisa juga dengan cara lain :set hls , ini juga singkatan dari hlsearch
 set incsearch "ini saat kita mengetik pada mode cari, maka akan berwarna, bisa juga dengan cara lain :set inc , ini juga singkatan dari incearch
-
-
+set relativenumber "ini untuk menampilkan relatif number
+set clipboard=unnamedplus " ini untuk agar vim dapat membaca copy dan paster dengan ctrl+shit+c dan ctrl+shitf+v
+"note jika tidak berfungsi berarti harus menginstall apliksi `x-clip atau wl-clipboard` terlebih dahulu
 
 "set ic , " ini untuk menonaktivkan ignorecase, karena bawaan nya vim itu case sensitif, jadi pencarian kita bisa mengabaikan besar kecil,
 "untuk ic ini rekomendasi nya gunakan , setingan temporary saja, atau bisa juga gunakan saat , satu kali saat gunakan saja, seperti ini `/katacari\q`
